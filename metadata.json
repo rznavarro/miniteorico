@@ -1,0 +1,6 @@
+{
+  "name": "Mini Teórico",
+  "description": "App de aprendizaje diario para preparar el examen teórico de licencia de conducir Clase B en Chile, con lecciones de 2-5 min, simulacros, racha e integración con Airtable.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
